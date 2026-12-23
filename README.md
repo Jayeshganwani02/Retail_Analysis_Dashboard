@@ -2,7 +2,7 @@
 
 An executive retail dashboard built in **Power BI**. It turns six raw retail files into one view of sales, profit, products, stores, customers and inventory for senior management.
 
-![Executive Overview](screenshots/Executive-Overview.png)
+![Executive Overview](Executive-Overview.png)
 
 ## Contents
 
