@@ -46,7 +46,7 @@ A Sales / Profit / Units switch drives the charts: top 10 products, top 10 subca
 
 ### 3. Discounts, Customers and Inventory
 Profit margin by discount level, average daily sales on promotion and normal days, customers by loyalty tier, and stock cover by category. KPI cards cover discounts, customers, stock and reorder status.
-![Discounts, Customers and Inventory](screenshots/Discounts_Customers _Inventory.png)
+![Discounts, Customers and Inventory](screenshots/Discounts_Customers_Inventory.png)
 
 ## Key findings
 Values are for January 2021 to October 2025 with no filters applied.
