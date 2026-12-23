@@ -2,7 +2,7 @@
 
 An executive retail dashboard built in **Power BI**. It turns six raw retail files into one view of sales, profit, products, stores, customers and inventory for senior management.
 
-![Executive Overview](screenshots/executive_overview.png)
+![Executive Overview](screenshots/Executive_Overview.png)
 
 ## Contents
 
@@ -38,15 +38,15 @@ All pages share the same filters: **Year, City, Store Type, Category and Channel
 
 ### 1. Executive Overview
 KPI cards: Total Sales, Total Profit, Profit Margin, Units Sold, Transactions, Avg Sale, Active Stores, Products Sold. Charts: sales and profit by month, by category, by channel and by city.
-![Executive Overview](screenshots/executive_overview.png)
+![Executive Overview](screenshots/Executive_Overview.png)
 
 ### 2. Products and Stores
 A Sales / Profit / Units switch drives the charts: top 10 products, top 10 subcategories, top 10 stores and sales by store type. KPI cards add Avg Sales per Store, Avg Sales per Product, Top Store and Top Product.
-![Products and Stores](screenshots/products_&_stores.png)
+![Products and Stores](screenshots/Products_&_Stores.png)
 
 ### 3. Discounts, Customers and Inventory
 Profit margin by discount level, average daily sales on promotion and normal days, customers by loyalty tier, and stock cover by category. KPI cards cover discounts, customers, stock and reorder status.
-![Discounts, Customers and Inventory](screenshots/discounts_customers_inventory.png)
+![Discounts, Customers and Inventory](screenshots/Discounts_Customers _Inventory.png)
 
 ## Key findings
 Values are for January 2021 to October 2025 with no filters applied.
